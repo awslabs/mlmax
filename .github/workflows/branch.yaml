@@ -6,6 +6,9 @@ on:
   push:
     paths:
     - 'src/**'
+permissions:
+  contents: read
+
 jobs:
   lint:
     runs-on: ubuntu-latest
